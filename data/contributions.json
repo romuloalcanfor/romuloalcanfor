@@ -1,9 +1,9 @@
 {
  "user": "romuloalcanfor",
- "updated": "2026-11-28",
- "total": 5662,
+ "updated": "2026-11-29",
+ "total": 5663,
  "longest_streak": 64,
- "current_streak": 1,
+ "current_streak": 2,
  "best_day": {
   "date": "2026-05-04",
   "count": 202
@@ -21,44 +21,9 @@
   "2026-08": 461,
   "2026-09": 617,
   "2026-10": 570,
-  "2026-11": 325
+  "2026-11": 326
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-27",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-28",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-29",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-11-30",
    "level": 0,
@@ -1876,6 +1841,11 @@
   },
   {
    "date": "2026-11-28",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-11-29",
    "level": 0,
    "count": 0
   }
